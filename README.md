@@ -1,6 +1,6 @@
 # 📄 CV Generator
 
-Un générateur de CV en ligne construit avec **Next.js 14**, **TypeScript** et **Tailwind CSS**. L'utilisateur remplit un formulaire multi-étapes (infos personnelles, expérience, formation, compétences), visualise un aperçu en direct de son CV, puis l'exporte en **PDF** en un clic grâce à `@react-pdf/renderer`.
+Un générateur de CV en ligne construit avec **Next.js 14**, **TypeScript** et **Tailwind CSS**. L'utilisateur remplit un formulaire multi-étapes (infos personnelles, expérience, formation, compétences), visualise un aperçu en direct de son CV, puis l'exporte en **PDF** en un clic grâce à `@react-pdf/renderer`. Le projet a été publié en juin 2024.
 
 ## ✨ Fonctionnalités
 
